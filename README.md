@@ -1,28 +1,20 @@
-# Станислав Василевский — AI/Python Developer
+# Станислав Василевский · KaipSonics
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</div>
+Разрабатываю веб-приложения и автоматизирую рабочие процессы: от формы и интеграции с API до проверки результата и обработки сбоев. Основной продукт — **ASV Online**, многодорожечная среда для автоматической обработки звука. Загружаешь инструментал и вокальные дорожки, на выходе получаешь обработанный микс. Логику обработки строю на опыте работы со звуком.
 
-## Обо мне
-Я Python/AI-разработчик. Специализируюсь на создании AI-приложений, backend-сервисов и MVP полного цикла — от идеи и архитектуры до деплоя и сопровождения.
-Активно использую современные LLM-инструменты (Claude Code, Cursor) как неотъемлемую часть инженерного процесса, выступая архитектором решений и фокусируясь на продуктовой ценности создаваемого софта.
+## Что открыть
 
-## Стек технологий
-- **Backend**: Python, FastAPI, PostgreSQL, REST API
-- **Инфраструктура**: Docker, Git, Linux
-- **Frontend / Fullstack**: Vue.js, Laravel, JavaScript, TypeScript
-- **AI / LLM**: Prompt Engineering, AI Automation, ChatGPT, Claude
+| Проект | Что можно проверить |
+| --- | --- |
+| **Intake Desk · автоматизация заявок** | [Открыть приложение](https://kaipsonics.github.io/intake-desk/) · [Код](https://github.com/KaipSonics/intake-desk). Подайте вымышленную заявку, повторите её и подтвердите черновик. Публичный сценарий работает локально в браузере; сервер, workflow n8n и адаптер Битрикс24 — в репозитории. |
+| **ASV Command Center · согласование релизов** | [Пройти сценарий релиза](https://kaipsonics.github.io/asv-portfolio-demos/command-center/) · [Код публичной версии](https://github.com/KaipSonics/asv-portfolio-demos). Постановка задачи → проверка QA → решение о запуске. Рабочий репозиторий и данные закрыты. |
+| **ASV Scout · поиск и CRM** | [Код и инструкция](https://github.com/KaipSonics/ai-music-scout). Поиск и оценка сигналов, проверка источника человеком и перенос в воронку. В README описаны изолированный режим, тесты и ограничения VK API. |
 
-## Ключевые проекты
-* [**ai-music-scout**](https://github.com/KaipSonics/ai-music-scout) — Система поиска и AI-анализа потенциальных клиентов во ВКонтакте (сбор данных, AI-скоринг кандидатов, CRM-воронка).
-* [**yandex-maps-reviews**](https://github.com/KaipSonics/yandex-maps-reviews) — Веб-приложение для анализа отзывов организаций.
-* [**ai-music-reference-generator**](https://github.com/KaipSonics/ai-music-reference-generator) — AI-инструмент генерации музыкальных референсов с интеграцией LLM.
-* [**polza-outreach**](https://github.com/KaipSonics/polza-outreach) — Скрипты для парсинга и взаимодействия с аудиторией VK.
+## Если хотите посмотреть конкретный навык
 
-## Контакты
-- 📧 **Email**: [kaip1703@yandex.ru](mailto:kaip1703@yandex.ru)
-- 💬 **Telegram**: [@Kaip_Sonics](https://t.me/Kaip_Sonics)
+- **Python и проверка данных:** [финансовое тестовое](https://github.com/KaipSonics/ai-first-finance-test-task) — сверка договоров и платежей, расчёты на Decimal и 39 автоматических тестов. [Синхронизация остатков](https://github.com/KaipSonics/inventory-sync-demo) — учебный сервис с имитатором API, без данных продавца.
+- **Веб и аналитика:** [Яндекс Карты: анализ отзывов](https://github.com/KaipSonics/yandex-maps-reviews), [генератор музыкальных референсов](https://github.com/KaipSonics/ai-music-reference-generator) и [кабинет Founding Artists](https://kaipsonics.github.io/asv-portfolio-demos/founding-artists/).
+
+**Инструменты:** Python, FastAPI, PostgreSQL, TypeScript, REST API, Docker, GitHub. Ищу удалённую работу и проектные задачи по веб-разработке и автоматизации.
+
+[Telegram: @Kaip_Sonics](https://t.me/Kaip_Sonics) · [Почта](mailto:kaip1703@yandex.ru)
